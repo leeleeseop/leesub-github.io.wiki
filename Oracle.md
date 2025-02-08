@@ -34,3 +34,22 @@ UK : unique - 중복 불가 (핸드폰 번호, 이메일 주민등록번호 중�
 FK : Forien Key (외래 키 =  외부 키 = 참조값) - 외부에 정해진 지정된 컬럼에 데이터가 존재해야한다. (다른 지정된 곳에 데이터가 있으면 집어넣을수있다)
 
 CK :  Check - 조건을 지정해서 조건에 맞아야 한다.
+
+
+-# 오류
+ORA-1861 : 리터럴이 형식 문자열과 일치하지 않음
+날짜 즉 date 타입을 String형식으러 넣으려 하거나 date형식과 String형식을 비교 하려고 할때 발생하는 에러
+
+ORA-01821 : 날짜 형식이 올바르지 않음
+TO_CHAR 사용시 문자열 포맷이 잘못되면 발생하는 에러
+
+ORA-00917 : 누락된 콤마
+
+ORA-00984 : 열을 사용할 수 없습니다
+
+ORA-02290: check constraint violated(제약조건 위반)
+`ORA-02290: check constraint violated(제약조건 위반)
+card_status VARCHAR2(20) DEFAULT '정상' NOT NULL CONSTRAINT chk_card_status CHECK (card_status IN ('활성', '정지', '해지')),`
+테이블에서 '활성' 이라고 작성을 해야하는데 '정상'으로 작성하여 오류 발생
+
+ORA-00904 : 부적합한 식별자 (입력된 열 이름이 누락되었거나 잘못 되었을 경우)
