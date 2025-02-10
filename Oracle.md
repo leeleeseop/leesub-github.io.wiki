@@ -35,6 +35,15 @@ FK : Forien Key (외래 키 =  외부 키 = 참조값) - 외부에 정해진 지
 
 CK :  Check - 조건을 지정해서 조건에 맞아야 한다.
 
+#게시판 데이터 정렬과 날짜 변환
+`to_char(writeDate, 'yyyy-mm-dd') as writeDate,hit from board`
+writedate 의 타입 date
+to_char - char 타입
+writeDate - char 타입
+
+asc 하면 no가 밑으로
+
+#WHERE절 최적화, 인덱스 생성 기준 및 데이터 처리 개념
 
 # 오류
 ORA-1861 : 리터럴이 형식 문자열과 일치하지 않음
