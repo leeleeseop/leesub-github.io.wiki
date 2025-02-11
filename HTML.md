@@ -56,4 +56,4 @@ float-rigth:  오른쪽으로 정렬
 메뉴바 만들기
 `<a class="navbar-brand" href="/">Webjjang</a>` : 사이트의 홈
 ![](![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/7c153dce-97d3-43c5-ae5a-6c4de76cbf7d/fb96c88b-6071-4457-8b1e-b79acfd7cf7a/Untitled.png))
-<b> : 글시체를 볼드체로 
+`<b>` : 글시체를 볼드체로 
