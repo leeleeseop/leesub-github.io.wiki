@@ -1,4 +1,4 @@
-#코드용어 이해
+# 코드용어 이해
 - 자바 개발 도구(JDK: java Development Kit)
 - 자바 실행 환경(JRE: Java Runtime Envlronment)
 - `public class Hello`: 클래스선언, 클래스명 = 파일명 -> Hello.java
