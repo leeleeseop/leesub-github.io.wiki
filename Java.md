@@ -3,11 +3,12 @@
 - 자바 실행 환경(JRE: Java Runtime Envlronment)
 - `public class Hello`: 클래스선언, 클래스명 = 파일명 -> Hello.java
 - `public static void main(String[] args)`: 메소드
+- 주석(comment) 프로그램 설명을 붙인 것
 
 
 # Java 데이터 처리
 
-Java - 데이터 처리를 위한 컴퓨터 언어(내부) -> DB에 처리된 데이터를 넣는다. (외부)
+> Java - 데이터 처리를 위한 컴퓨터 언어(내부) -> DB에 처리된 데이터를 넣는다.(외부)
 내부 저장 - 변수
 1. 기본변수 - 숫자, 문자, 논리 : 값을 가지고 운영
 byte - short - int - long / float - double / char / boolean
