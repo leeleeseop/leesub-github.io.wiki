@@ -1,3 +1,10 @@
+#코드용어 이해
+- 자바 개발 도구(JDK: java Development Kit)
+- 자바 실행 환경(JRE: Java Runtime Envlronment)
+- `public class Hello`: 클래스선언, 클래스명 = 파일명 -> Hello.java
+- `public static void main(String[] args)`: 메소드
+
+
 # Java 데이터 처리
 
 Java - 데이터 처리를 위한 컴퓨터 언어(내부) -> DB에 처리된 데이터를 넣는다. (외부)
