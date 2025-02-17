@@ -10,14 +10,12 @@
 
 Java - 데이터 처리를 위한 컴퓨터 언어(내부) -> DB에 처리된 데이터를 넣는다. (외부)
 내부 저장 - 변수
-
-***
-기본변수 - 숫자, 문자, 논리 : 값을 가지고 운영
+* 기본변수 - 숫자, 문자, 논리 : 값을 가지고 운영
 byte - short - int - long / float - double / char / boolean
 
 래퍼클래스
 Byte - Short-Integer-Long / Character
-참조형 변수 - 주소를 가지고 운영
+* 참조형 변수 - 주소를 가지고 운영
 ***
 
 static, new(*) ==> 생성자 - 클래스이름동일, 리턴타입이 없다.
@@ -37,6 +35,4 @@ public long getTitle(){return title;} public void setTitle(long title) {this.tit
 : Main - BoardController - BoardList Service - BoardDAO
 
 - Controller 구조 : 메뉴 선택 / 데이터 수집 - while(true){메뉴, 출럭, 메뉴 선택, 메뉴처리} 무한로프
-***
 
-***
