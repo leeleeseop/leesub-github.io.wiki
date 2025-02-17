@@ -10,12 +10,12 @@
 
 Java - 데이터 처리를 위한 컴퓨터 언어(내부) -> DB에 처리된 데이터를 넣는다. (외부)
 내부 저장 - 변수
-1. 기본변수 - 숫자, 문자, 논리 : 값을 가지고 운영
+기본변수 - 숫자, 문자, 논리 : 값을 가지고 운영
 byte - short - int - long / float - double / char / boolean
 
 래퍼클래스
 Byte - Short-Integer-Long / Character
-1. 참조형 변수 - 주소를 가지고 운영
+참조형 변수 - 주소를 가지고 운영
 static, new(*) ==> 생성자 - 클래스이름동일, 리턴타입이 없다.
 배열 - 인덱스, 길이,-length
 for( int i = 0; i < scores.length; i++) syseo(scores[i])
