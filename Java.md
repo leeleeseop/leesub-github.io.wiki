@@ -5,6 +5,7 @@
 - `public static void main(String[] args)`: 메소드
 - 주석(comment) 프로그램 설명을 붙인 것
 
+***
 
 # Java 데이터 처리
 
@@ -36,3 +37,24 @@ public long getTitle(){return title;} public void setTitle(long title) {this.tit
 : Main - BoardController - BoardList Service - BoardDAO
 
 - Controller 구조 : 메뉴 선택 / 데이터 수집 - while(true){메뉴, 출럭, 메뉴 선택, 메뉴처리} 무한로프
+
+***
+
+# 연산자
+연산자(operator): 연산에 사용되는 데이터
+피연산자(operand): 연산식에서 연산되는 데이터
+제어문(control statement): 실행 흐름을 개발자가 원하는 방향으로 바꿀 수 있도록 해주는 문법
+* 조건문: if문 switch문
+* 반복문: for문, while문, do-while문
+
+조건문(conditional statement)
+특정 조건을 만족할때 코드를 실행하는 문법
+* if문: 괄호 내의 조건식이 참이면 블록 내의 문장을 실행
+* else문: if문의 조건이 거짓이면 블록 내의 문장을 실행
+* else if문: if문의 조건식이 거짓일 때 실행시킬 코드에 추가 조건을 걸고 싶을 때 사용
+
+반복문(loop)
+(특정 조건을 만족하는 동안 반복해서 실행하는 문법)
+* for문: 반복 횟수가 정해진 경우에 주로 사용
+* while문: 반복 횟수를 모를 때 주로 사용
+* do-while문: 조건 만족 여부와 상관없이 코드를 먼저 실행하고 그 다음 루프부터 조건을 검사
