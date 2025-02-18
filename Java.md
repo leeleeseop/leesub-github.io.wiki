@@ -25,8 +25,11 @@ for(int score : scores) syso(score)
 
 클래스 - 데이터 저장 - boardVO = boardDAO = Board : 변수가 주
 pritvat 변수 , setter & getter, toString()
+
 privat long no; private String title;
+
 public long getNo(){return no;} public void setNo(long no) {[[this.no](http://this.no/)](http://this.no/) = no};
+
 public long getTitle(){return title;} public void setTitle(long title) {this.title = title;}
 
 클래스 구조 - 데이터를 처리할 목적 : 메서드가 주
