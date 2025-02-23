@@ -140,3 +140,6 @@ public long getTitle(){return title;} public void setTitle(long title) {this.tit
 
 * refVal2 != refVar3: false
 
+### 문자열(String) 타입
+
+문자열 비교
