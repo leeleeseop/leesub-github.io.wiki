@@ -101,6 +101,42 @@ public long getTitle(){return title;} public void setTitle(long title) {this.tit
 
 * break문: for, while, do-while, switch문들을 종료할때 사용
 
-* 
+***
 
+# 참조타입
+
+### 메모리 영역
+
+* 메소드 영역: 클래스 정보, static변수, 변수정보, 메소드정보 등을 저장합니다.
+
+* 힙 영역: new를 사용하여 객체를 만들때 저장
+
+* 스택 영역: 기본 자료형을 생성할 떄 저장하는 공간으로, 변수나 정보들이 저장되는 영역
+
+### 참조 타입 변수의 == != 연산
+
+스택영역
+* refVar1
+
+* refVar2
+
+* refVar3
+
+힙 영역
+
+* refVar1 = 객체1
+
+* refVar2 = 객체2
+
+* refVar3 = 객체2
+
+연산 결과
+
+* refVal1 == refVar2: false
+
+* refVal1 != refVar2: true
+
+* refVal2 == refVar3: true
+
+* refVal2 != refVar3: false
 
