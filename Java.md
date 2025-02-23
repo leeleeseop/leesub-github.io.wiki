@@ -44,6 +44,7 @@ public long getTitle(){return title;} public void setTitle(long title) {this.tit
 
 ### 부호/증감 연산자
 +(피연산자): 피연산자의 부호 유지
+
 -(피연산자): 피연산자의 부호 변경
 
 ### 산술 연산자
@@ -71,3 +72,35 @@ public long getTitle(){return title;} public void setTitle(long title) {this.tit
 * 피연산자1 < 피연산자2: 피연산자1이 작은지 검사
 
 * 피연산자1 <= 피연산자2: 피연산자1이 작거나 같은지 검사
+
+### 삼항 연산자
+
+* 삼항연산자는 (피연산자 ? 피연산자 : 피연산자) 총 3개의 피연산자를 가진다.
+
+***
+
+# 조건문/반복문
+
+### 조건문
+
+* if문: 조건식이 true면 실행 / false면 실행하지 않는다
+
+* else문: if문의 조건식이 false일때 실행
+
+* else if문: if문의 조건에서 추가로 다른 조건으로 검사할때
+ 
+* switch문: 변수의 값에 따라서 실행문이 결정이 된다
+
+### 반복문
+
+* for문: 똑같은 실행문을 반복적으로 실행해야 할 경우
+
+* while문: 조건식이 true일 경우에 계속해서 반복 / false가 되면 반복을 멈추고 while문을 종료
+
+* do-while문: 먼저 실행문을 실행후 실행결과 따라서 반복 실행할지 결정
+
+* break문: for, while, do-while, switch문들을 종료할때 사용
+
+* 
+
+
