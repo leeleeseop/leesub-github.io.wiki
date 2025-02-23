@@ -142,4 +142,4 @@ public long getTitle(){return title;} public void setTitle(long title) {this.tit
 
 ### 문자열(String) 타입
 
-문자열 비교
+* 문자열 비교: 두 문자열의 내용이 동일한지 아닌지를 확인하는 작업
