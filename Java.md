@@ -1,6 +1,6 @@
 # Java설치 및 환경설정
 1. JDK다운로드
-![]("C:\Users\이이섭\OneDrive\사진\gitHub\Java설치 및 환경설정의 1.png")
+![](공부/Wiki/Java/이미지설치 및 환경설정의 1.png)
 
 
 # 코드용어 이해
