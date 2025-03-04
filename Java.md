@@ -1,3 +1,8 @@
+# Java설치 및 환경설정
+1. JDK다운로드
+![]("C:\Users\이이섭\OneDrive\사진\gitHub\Java설치 및 환경설정의 1.png")
+
+
 # 코드용어 이해
 - 자바 개발 도구(JDK: java Development Kit)
 - 자바 실행 환경(JRE: Java Runtime Envlronment)
