@@ -3,6 +3,7 @@
 ![](https://github.com/leeleeseop/leesub-github.io/blob/main/%EA%B3%B5%EB%B6%80/Wiki/Java/%EC%9D%B4%EB%AF%B8%EC%A7%80%EC%84%A4%EC%B9%98%20%EB%B0%8F%20%ED%99%98%EA%B2%BD%EC%84%A4%EC%A0%95%EC%9D%98%201.png)
 
 2. 기본 설치
+
 ![](https://github.com/leeleeseop/leesub-github.io/blob/main/%EA%B3%B5%EB%B6%80/Wiki/Java/Java%EC%84%A4%EC%B9%98%20%EB%B0%8F%20%ED%99%98%EA%B2%BD%EC%84%A4%EC%A0%95%EC%9D%98%202.png)
 
 
