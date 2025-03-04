@@ -1,6 +1,6 @@
 # Java설치 및 환경설정
 1. JDK다운로드
-![](공부/Wiki/Java/이미지설치 및 환경설정의 1.png)
+![](https://github.com/leeleeseop/leesub-github.io/blob/main/%EA%B3%B5%EB%B6%80/Wiki/Java/%EC%9D%B4%EB%AF%B8%EC%A7%80%EC%84%A4%EC%B9%98%20%EB%B0%8F%20%ED%99%98%EA%B2%BD%EC%84%A4%EC%A0%95%EC%9D%98%201.png)
 
 
 # 코드용어 이해
