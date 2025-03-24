@@ -38,139 +38,84 @@
 
 ***
 
-# Java 데이터 처리
+# 1. 자료형(Data Type)
 
-Java - 데이터 처리를 위한 컴퓨터 언어(내부) -> DB에 처리된 데이터를 넣는다. (외부)
-내부 저장 - 변수
-* 기본변수 - 숫자, 문자, 논리 : 값을 가지고 운영
-byte - short - int - long / float - double / char / boolean
+## 1-1. 기본자료형(Primitive Data Type) : 데이터를 저장하기 위해 변수에 실제 값을 가지고 있음
 
-래퍼클래스
-Byte - Short-Integer-Long / Character
-* 참조형 변수 - 주소를 가지고 운영
-static, new(*) ==> 생성자 - 클래스이름동일, 리턴타입이 없다.
-배열 - 인덱스, 길이,-length
-for( int i = 0; i < scores.length; i++) syseo(scores[i])
+- 숫자, 문자, 논리값 등
 
-forlich
-for(int score : scores) syso(score)
+## 1-2. 참조 자료형(Reference Data Type) : 데이터가 저장 된 메모리의 주소
 
-클래스 - 데이터 저장 - boardVO = boardDAO = Board : 변수가 주
-pritvat 변수 , setter & getter, toString()
-
-privat long no; private String title;
-
-public long getNo(){return no;} public void setNo(long no) {[[this.no](http://this.no/)](http://this.no/) = no};
-
-public long getTitle(){return title;} public void setTitle(long title) {this.title = title;}
-
-클래스 구조 - 데이터를 처리할 목적 : 메서드가 주
-: Main - BoardController - BoardList Service - BoardDAO
-
-- Controller 구조 : 메뉴 선택 / 데이터 수집 - while(true){메뉴, 출럭, 메뉴 선택, 메뉴처리} 무한로프
+- 클래스, 인터페이스, 배열, 열거타입 등
 
 ***
 
-# 연산자
+# 2. 변수선언
 
-### 부호/증감 연산자
-+(피연산자): 피연산자의 부호 유지
+### 변수(variable) = 하나의 값을 저장할수 있는 메모리 이름
+- 자바의 변수는 한번 선언 된 타입의 값만 저장할 수 있
+- 정수형 변수에는 정수 값만 저장할 수 있고 문자혀 변수에는 문자 값만 저장할 수 있다
 
--(피연산자): 피연산자의 부호 변경
+`int score;` : 변수선언 : score라는 이름의 정수형 변수를 선언
 
-### 산술 연산자
-(피연산자) + (피연산자): 덧셈연산
-
-(피연산자) - (피연산자): 뺼셈연산
-
-(피연산자) * (피연산자): 곱셈연산
-
-(피연산자) / (피연산자): 나눗셈연산
-
-(피연산자) % (피연산자): 나눗셈의 나머지 연산 
-
-### 비교 연산자
-동등비교
-* 피연산자1 == 피연산자2: 두 피연산자 값이 같은지 검사
-
-* 피연산자1 != 피연산자2: 두 피연산자 값이 다른지 검사
-
-크기비교
-* 피연산자1 > 피연산자2: 피연산자1이 큰지 검사
-
-* 피연산자1 >= 피연산자2: 피연산자1이 크거나 같은지 검사
-
-* 피연산자1 < 피연산자2: 피연산자1이 작은지 검사
-
-* 피연산자1 <= 피연산자2: 피연산자1이 작거나 같은지 검사
-
-### 삼항 연산자
-
-* 삼항연산자는 (피연산자 ? 피연산자 : 피연산자) 총 3개의 피연산자를 가진다.
+`score = 90;` : 값 대입 : score라는 변수에 정수 값 90을 저장
 
 ***
 
-# 조건문/반복문
+# 3. 정수 타입
 
-### 조건문
+자바는 정수, 실수, 논리값을 저장할 수 있는 기본타입이 있다
 
-* if문: 조건식이 true면 실행 / false면 실행하지 않는다
+**정수** : byte, char, short, int, long
 
-* else문: if문의 조건식이 false일때 실행
+**실수** : float, double
 
-* else if문: if문의 조건에서 추가로 다른 조건으로 검사할때
- 
-* switch문: 변수의 값에 따라서 실행문이 결정이 된다
+**논리(true/false)** : boolean
 
-### 반복문
+정수 타입의 메모리 크기
 
-* for문: 똑같은 실행문을 반복적으로 실행해야 할 경우
+**byte** : 1byte | 8bit
 
-* while문: 조건식이 true일 경우에 계속해서 반복 / false가 되면 반복을 멈추고 while문을 종료
+**short** : 2byte | 16bit
 
-* do-while문: 먼저 실행문을 실행후 실행결과 따라서 반복 실행할지 결정
+**int** : 4byte | 32bit
 
-* break문: for, while, do-while, switch문들을 종료할때 사용
+**long** : 8byte | 64bit
 
 ***
 
-# 참조타입
+# 4. 문자 타입
 
-### 메모리 영역
+하나의 문자를 작은따옴표(')로 감싸 주어야 한다. (")쌍따옴표를 사용하면 에러
 
-* 메소드 영역: 클래스 정보, static변수, 변수정보, 메소드정보 등을 저장합니다.
+**char** : 2byte | 16bit
 
-* 힙 영역: new를 사용하여 객체를 만들때 저장
+***
 
-* 스택 영역: 기본 자료형을 생성할 떄 저장하는 공간으로, 변수나 정보들이 저장되는 영역
+# 5. 실수 타입
 
-### 참조 타입 변수의 == != 연산
+실수타입에는 float과 double을 표현하는 타입
 
-스택영역
-* refVar1
+**float** : 4byte | 32bit
 
-* refVar2
+**double** : 8byte | 64bit
 
-* refVar3
+***
 
-힙 영역
+# 6. 논리 타입
 
-* refVar1 = 객체1
+참(true) 또는 거짓(false)을 표현하는 타입
 
-* refVar2 = 객체2
+**boolean** : 1byte | 1bit
 
-* refVar3 = 객체2
+`int x = 10;`
 
-연산 결과
+ `boolean result = (x == 20);` : 변수 x의 값이 20인가?
 
-* refVal1 == refVar2: false
+ `boolean result = (x != 20);` : 변수 x의 값이 20이 아닌가?
 
-* refVal1 != refVar2: true
+ `boolean result = (x > 20);` : 변수 x의 값이 20보다 큰가?
 
-* refVal2 == refVar3: true
+***
 
-* refVal2 != refVar3: false
-
-### 문자열(String) 타입
-
-* 문자열 비교: 두 문자열의 내용이 동일한지 아닌지를 확인하는 작업
+# 7. 
