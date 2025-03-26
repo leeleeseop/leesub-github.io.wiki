@@ -56,64 +56,6 @@ https://github.com/leeleeseop/leesub-github.io/blob/main/%EA%B3%B5%EB%B6%80/Wiki
 
 * main: 메서드의 이름
 
-* String[] args: 매개변수# 1. Java설치 및 환경설정
-
-## 1-1 JDK다운로드
-
-![](https://github.com/leeleeseop/leesub-github.io/blob/main/%EA%B3%B5%EB%B6%80/Wiki/Java/%EC%9D%B4%EB%AF%B8%EC%A7%80%EC%84%A4%EC%B9%98%20%EB%B0%8F%20%ED%99%98%EA%B2%BD%EC%84%A4%EC%A0%95%EC%9D%98%201.png)
-
-## 1-2 기본설치
-
-![](https://github.com/leeleeseop/leesub-github.io/blob/main/%EA%B3%B5%EB%B6%80/Wiki/Java/Java%EC%84%A4%EC%B9%98%20%EB%B0%8F%20%ED%99%98%EA%B2%BD%EC%84%A4%EC%A0%95%EC%9D%98%202.png)
-
-## 1-3 환경변수
-
-* JAVA_HOME 추가 시스템 환경변수 편집 > 고급 밑에 환경변수 시스템 변수 > 새로만들기
-* 변수이름: JAVA_HOME
-* 변수값: C:\Program Files\Java\jdk-17
-
-![](https://github.com/leeleeseop/leesub-github.io/blob/main/%EA%B3%B5%EB%B6%80/Wiki/Java/Java%EC%84%A4%EC%B9%98%20%EB%B0%8F%20%ED%99%98%EA%B2%BD%EC%84%A4%EC%A0%95%EC%9D%98%203.png)
-
-* PATH 수정
-* %JAVA_HOME&bin 추가
-
-## 1-4 실행확인
-* cmd 실행
-* java -vesion
-* javac -version
-
-https://github.com/leeleeseop/leesub-github.io/blob/main/%EA%B3%B5%EB%B6%80/Wiki/Java/Java%EC%84%A4%EC%B9%98%20%EB%B0%8F%20%ED%99%98%EA%B2%BD%EC%84%A4%EC%A0%95%EC%9D%98%205.png
-
-***
-
-# 2. 자바코드 이해
-
-## 2-1 클래스 선언
-
-`public class Hello{}`
-
-**public class Hello**: 클래스 선언 **Hello**: 클래스명 = **소스파일명(Hello.java)** 소스파일명과 이름이 일치해야한다
-
-* public: 다른 패키지에서도 사용이 가능
-
-* class: 객체를 생성하는 틀(설계도)
-
-**{ }** 중괄호는 클래스 블록(클래스에 내용이 작성된다)
-
-## 2-2 main() 메소드 선언
-
-`public static void main(String[] args) {}`
-
-**public static void main(String[] args) {}**: 자바 프로그램의 시작점으로 가장 먼저 호출되는 곳
-
-* public: 접근제한자
-
-* static: 별도의 객체생성없이 모든 객체와 공유가 가능
-
-* void: 이 메소드가 아무 값도 반환하지 않음
-
-* main: 메서드의 이름
-
 * String[] args: argument를 저장하는 매개변수
 
 ***
