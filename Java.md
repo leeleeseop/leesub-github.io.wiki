@@ -200,3 +200,11 @@ long타입은 int 타입보다 크기 때문에 (int)캐스팅을 해서 변환�
 `long a = 300;`
 
 `int b = (int) b; //캐스팅후 300이 그대로 유지` 
+
+**int > char**
+
+int타입은 char타입보다 크기 떄문에 (char)캐스팅 해서 변환을 시켜야한다
+
+`int a = 65;
+char b = (char)a;
+System.out.println(b); //A가 출력`
