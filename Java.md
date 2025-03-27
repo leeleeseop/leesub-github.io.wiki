@@ -94,9 +94,10 @@
 - 변수 이름은 첫 번째 글자가 문자여야 하고 중간부터 문자, 숫자를 포함할 수 있다
 - 변수명은 소문자로 시작해야 한다
 
-`int score; // socre라는 이름의 정수형 변수 선언`
-
-`socre = 90; // score라는 변수에 정수 값 90을 저장`
+```
+int score; // socre라는 이름의 정수형 변수 선언`
+socre = 90; // score라는 변수에 정수 값 90을 저장
+```
 
 ## 4-2 정수타입 (Integer Type)
 소수점 없이 전체 숫자만 표현하며 정수, 실수, 논리저장 할수있는 데이터 타입
@@ -138,13 +139,15 @@ char타입을 사용하여 하나의 문자를 표현하기 위한 데이터 타
 
 - boolean: 1byte | 1bit
 
-`int x = 10;`
+```
+int x = 10;
 
-`boolean result = (x == 20); // 변수 x의 값이 20인가?`
+boolean result = (x == 20); // 변수 x의 값이 20인가?
 
-`boolean result = (x != 20); // 변수 x의 값이 20아닌가?`
+boolean result = (x != 20); // 변수 x의 값이 20아닌가?
 
-`boolean result = (x > 20); // 변수 x의 값이 20보다 큰가?`
+boolean result = (x > 20); // 변수 x의 값이 20보다 큰가?
+```
 
 ***
 
@@ -165,23 +168,25 @@ byte < short < char < int < long < float < double
 
 byte타입의 값을 int타입으로 자동 변환 코드
 
-`byte a = 10;`
-
-`int b = a;  //자동 타입변환 됨`
+```
+byte a = 10;
+int b = a;  //자동 타입변환 됨
+```
 
 정수타입이 실수 타입으로 대입될 경우에는 무조건 자동 타입 변환이 된다( 실수타입은 정수타입보다 더 크기 떄문)
 
-`long a = 5000000000L;`
-
-`float b = a; //5.0e9f로 저장`
-
-`double c = a; //5.0e9로 저장`
+```
+long a = 5000000000L;
+float b = a; //5.0e9f로 저장
+double c = a; //5.0e9로 저장
+```
 
 char 타입의 경우 int타입으로 자동 변환되면 유니코드 값이 int에 대입된다
 
-`char a = 'a';`
-
-`int b = a; //97로 저장`
+```
+char a = 'a';
+int b = a; //97로 저장
+```
 
 ### 4-7-2 강제 타입변환(Casting)
 
@@ -191,9 +196,11 @@ char 타입의 경우 int타입으로 자동 변환되면 유니코드 값이 in
 
 int타입은 4byte의 크기를 가지고있지만 byte타입으로 변환하면 3byte는 삭제되고 10이 저장되어 있는 1byte값만 byte타입에 저장이 된다
 
-`int a = 10;` 
 
-`byte b = (byte)a; //강제 타입변환`
+```
+int a = 10;
+byte b = (byte)a; //강제 타입변환
+```
 
 **long > int**
 
@@ -201,14 +208,58 @@ long타입은 int 타입보다 크기 때문에 (int)캐스팅을 해서 변환�
 
 300을 갖고 있는 long타입 변수를 int타입으로 변환하면 앞에 4byte는 삭제되고 끝 4byte로 300을 저장할 수 있기 때문에 유지 할 수 있다
 
-`long a = 300;`
-
-`int b = (int) b; //캐스팅후 300이 그대로 유지` 
+```
+long a = 300;
+int b = (int) b; //캐스팅후 300이 그대로 유지
+```
 
 **int > char**
 
 int타입은 char타입보다 크기 떄문에 (char)캐스팅 해서 변환을 시켜야한다
 
-`int a = 65;
+```
+int a = 65;
 char b = (char)a;
-System.out.println(b); //A가 출력`
+System.out.println(b); //A가 출력
+```
+
+***실수 > 정수***
+
+실수타입은 정수타입 보다 크기 떄문에 캐스팅으로 변환을 시켜야 한다 이 경우 소수점 이하 부분은 버려지고 정수 부문만 저장된다
+
+```
+double a = 3.14;
+int b = (int) a; // 정수 부분인 3이 저장된다
+```
+
+### 4-7-3 연산식 자동 타입변환
+
+연산을 수행할때 서로 다른 데이터 타입의 피연산자 있을 경우 메모리 크기가 큰 자동 변환하여 연산을 한다
+
+byte 타입 변수가 핀연사자로 사용된 경우
+```
+byte a = 10;
+byte b = 20;
+
+byte result = a + b; //에러
+int result = a + b; // 30
+```
+
+int 타입과 double타입을 연산하는 경우 double 타입으로 자동 변형되고 연산수행
+```
+int a = 10;
+double b = 5.5;
+
+double result = a + b; //15.5
+```
+
+## 4-8 Scanner를 사용하여 입력 데이터를 변수에 저장
+
+키보드로부터 입력된 데이터를 잃고 변수에 저장하기 위해서 Scanner를 사용해야 한다
+
+scanner 변수를 선언하고 Scanner객체를 생성한다
+
+`Scanner scanner = new Scanner(System.in);`
+
+scanner.nextLine()을 실행하면 키보드로 입력된 내용을 문자열로 읽고 String변수에 저장한다
+`String inputData = scanner.nextLine();`
